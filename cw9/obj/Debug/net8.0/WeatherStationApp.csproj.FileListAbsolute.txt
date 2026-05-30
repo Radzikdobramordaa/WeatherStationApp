@@ -1,0 +1,15 @@
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\WeatherStationApp.exe
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\WeatherStationApp.deps.json
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\WeatherStationApp.runtimeconfig.json
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\WeatherStationApp.dll
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\WeatherStationApp.pdb
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.AssemblyInfoInputs.cache
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.AssemblyInfo.cs
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.csproj.CoreCompileInputs.cache
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.sourcelink.json
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.dll
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\refint\WeatherStationApp.dll
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.pdb
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\WeatherStationApp.genruntimeconfig.cache
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\ref\WeatherStationApp.dll

@@ -1,0 +1,15 @@
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\cw9.exe
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\cw9.deps.json
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\cw9.runtimeconfig.json
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\cw9.dll
+C:\ToDoApp\ToDoApp\cw9\bin\Debug\net8.0\cw9.pdb
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.GeneratedMSBuildEditorConfig.editorconfig
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.AssemblyInfoInputs.cache
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.AssemblyInfo.cs
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.csproj.CoreCompileInputs.cache
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.sourcelink.json
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.dll
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\refint\cw9.dll
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.pdb
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\cw9.genruntimeconfig.cache
+C:\ToDoApp\ToDoApp\cw9\obj\Debug\net8.0\ref\cw9.dll
